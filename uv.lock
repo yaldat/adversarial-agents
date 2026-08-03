@@ -1,0 +1,8 @@
+version = 1
+revision = 3
+requires-python = "==3.12.*"
+
+[[package]]
+name = "pacman-multi-agent-search"
+version = "1.0.4"
+source = { virtual = "." }

@@ -1,0 +1,10 @@
+[project]
+name = "pacman-multi-agent-search"
+version = "1.0.4"
+description = "UC Berkeley Pacman multi-agent search project with an alpha-beta AI agent."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+[tool.uv]
+package = false
